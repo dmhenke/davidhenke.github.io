@@ -79,7 +79,17 @@ ninja.data = [{
           section: "News",},{id: "news-started-drug2diseasediscovery-single-cell-foundation-model-embeddings-and-signature-reversal-to-nominate-candidate-therapeutics-for-lupus-early-and-exploratory",
           title: 'Started Drug2DiseaseDiscovery: single-cell foundation-model embeddings and signature reversal to nominate candidate therapeutics for...',
           description: "",
-          section: "News",},{id: "projects-preprint-digest",
+          section: "News",},{id: "projects-null-vector",
+          title: 'NULL VECTOR',
+          description: "Zero-gravity tactics in the browser — plan a move, press GO, and watch the ships drift, ricochet and freeze",
+          section: "Projects",handler: () => {
+              window.location.href = "/davidhenke.github.io/projects/10_project/";
+            },},{id: "projects-last-lantern",
+          title: 'Last Lantern',
+          description: "A 3D pirate strategy game played on the keyboard — trade, raid and salvage by day, and decide whether to light your lantern at night",
+          section: "Projects",handler: () => {
+              window.location.href = "/davidhenke.github.io/projects/11_project/";
+            },},{id: "projects-preprint-digest",
           title: 'Preprint Digest',
           description: "Automated daily digest of scientific preprints powered by LLMs",
           section: "Projects",handler: () => {
