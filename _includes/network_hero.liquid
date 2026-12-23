@@ -34,6 +34,7 @@
       H = 0,
       dpr = Math.min(window.devicePixelRatio || 1, 2);
     var raf = null;
+    var eyebrow = document.querySelector('.hero-network__eyebrow');
 
     function accent() {
       var c = getComputedStyle(document.documentElement).getPropertyValue('--global-theme-color').trim();
@@ -104,6 +105,14 @@
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(' + col + ',0.85)';
         ctx.fill();
+      }
+      // Small text is unreadable with lines through it; erase the network behind it.
+      // Measured per frame because the web font can change its width after load.
+      if (eyebrow) {
+        var c = canvas.getBoundingClientRect(),
+          e = eyebrow.getBoundingClientRect(),
+          pad = 8;
+        ctx.clearRect(e.left - c.left - pad, e.top - c.top - pad, e.width + 2 * pad, e.height + 2 * pad);
       }
     }
 

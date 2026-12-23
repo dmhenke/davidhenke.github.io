@@ -24,6 +24,7 @@ announcements:
   limit: 5
 
 selected_papers: true
+hide_publication_badges: true # badges stay on /publications/; keeps homepage light
 social: true
 
 latest_posts:
@@ -42,5 +43,5 @@ My primary tool is **R**. My primary motivation is the gap between a statistical
 
 <div class="featured-work" markdown="1">
 <span class="featured-work__label">Featured work</span>
-**BioPrimeLASSO** — *npj Precision Oncology* (2025). Network-priming recovered GAB2 as an EGFR dependency across 453 targets and 1,048 DepMap cell lines, a signal conventional feature selection missed. [Read the paper →](https://www.nature.com/articles/s41698-025-00825-9) · [Project page →]({{ '/projects/8_project/' | relative_url }})
+**BioPrimeLASSO** — *npj Precision Oncology* (2025). Network-primed LASSO for cancer dependency screens, released as an open-source R package. [Read the paper →](https://www.nature.com/articles/s41698-025-00825-9) · [Project page →]({{ '/projects/8_project/' | relative_url }})
 </div>

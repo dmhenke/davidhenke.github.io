@@ -82,6 +82,7 @@ og_image: https://dmhenke.github.io/davidhenke.github.io/assets/img/prof_pic.jpg
 google_analytics: # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
+goatcounter_code: # your GoatCounter site code, i.e. the CODE in CODE.goatcounter.com (no cookies, no banner needed)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
@@ -150,7 +151,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false # items render inline on the homepage and /news/; no thin standalone pages
   projects:
     output: true
 

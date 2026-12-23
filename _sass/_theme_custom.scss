@@ -123,3 +123,19 @@ tt {
 .bibliography .year {
   color: var(--global-theme-color);
 }
+
+// Phones: the portrait is full-width there, so show the bio first.
+@media (max-width: 575.98px) {
+  .about-article {
+    display: flex;
+    flex-direction: column;
+
+    > .clearfix {
+      order: -1;
+    }
+
+    > .profile {
+      margin: 0 0 1rem;
+    }
+  }
+}
