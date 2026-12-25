@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-23'
+  last_updated: '2026-12-25'
 papers:
   fCbxT2wAAAAJ:0EnyYjriUFMC:
     citations: 47
@@ -10,7 +10,7 @@ papers:
     title: Oligonucleotide capture sequencing of the SARS-CoV-2 genome and subgenomic fragments from COVID-19 individuals
     year: '2021'
   fCbxT2wAAAAJ:4DMP91E08xMC:
-    citations: 170
+    citations: 176
     title: Wastewater sequencing reveals community and variant dynamics of the collective human virome
     year: '2023'
   fCbxT2wAAAAJ:4TOpqqG69KYC:
@@ -34,7 +34,7 @@ papers:
     title: Bio-primed machine learning to enhance discovery of relevant biomarkers
     year: '2025'
   fCbxT2wAAAAJ:IjCSPb-OGe4C:
-    citations: 64
+    citations: 66
     title: Multiple respiratory syncytial virus (RSV) strains infecting HEp-2 and A549 cells reveal cell line-dependent differences in resistance to RSV infection
     year: '2022'
   fCbxT2wAAAAJ:L8Ckcad2t8MC:
@@ -62,7 +62,7 @@ papers:
     title: Evolutionary dynamics of Respiratory Syncytial Virus in pre-pandemic, pandemic, and post-pandemic periods in Houston, Texas, USA
     year: '2026'
   fCbxT2wAAAAJ:Se3iqnhoufwC:
-    citations: 162
+    citations: 163
     title: Sequence variability of the respiratory syncytial virus (RSV) fusion gene among contemporary and historical genotypes of RSV/A and RSV/B
     year: '2017'
   fCbxT2wAAAAJ:TFP_iSt0sucC:
@@ -70,7 +70,7 @@ papers:
     title: 'Article type: Original Article-Platelets'
     year: Unknown Year
   fCbxT2wAAAAJ:Tyk-4Ss8FVUC:
-    citations: 199
+    citations: 201
     title: Association of nasopharyngeal microbiota profiles with bronchiolitis severity in infants hospitalised for bronchiolitis
     year: '2016'
   fCbxT2wAAAAJ:UeHWp8X0CEIC:
@@ -94,11 +94,11 @@ papers:
     title: Evidence for Feasibility of Fetal Trophoblastic Cell-Based Noninvasive Prenatal Testing
     year: '2017'
   fCbxT2wAAAAJ:YsMSGLbcyi4C:
-    citations: 9
+    citations: 10
     title: The third international hackathon for applying insights into large-scale genomic composition to use cases in a wide range of organisms
     year: '2022'
   fCbxT2wAAAAJ:ZeXyd9-uunAC:
-    citations: 38
+    citations: 40
     title: Infant-derived human nasal organoids exhibit relatively increased susceptibility, epithelial responses, and cytotoxicity during RSV infection
     year: '2024'
   fCbxT2wAAAAJ:_FxGoFyzp5QC:
@@ -133,6 +133,14 @@ papers:
     citations: 59
     title: "Reliable detection of subchromosomal deletions and duplications using cell\u2010based noninvasive prenatal testing"
     year: '2018'
+  fCbxT2wAAAAJ:isC4tDSrTZIC:
+    citations: 0
+    title: RSV & rhinovirus coinfection order dictates outcome via type III interferon-mediated interference in infant respiratory epithelium
+    year: '2026'
+  fCbxT2wAAAAJ:k_IJM867U9cC:
+    citations: 0
+    title: Coinfection order dictates viral interference between RSV and rhinovirus in infant respiratory epithelium, with differential sensitivity to type III interferon
+    year: '2026'
   fCbxT2wAAAAJ:mVmsd5A6BfQC:
     citations: 4
     title: Pediatric human nose organoids demonstrate greater susceptibility, epithelial responses, and cytotoxicity than adults during RSV infection
@@ -146,7 +154,7 @@ papers:
     title: "Strain-specific variability in viral kinetics, cytokine response, and cellular damage in air\u2013liquid cultures of human nasal organoids after infection with SARS-CoV-2"
     year: '2025'
   fCbxT2wAAAAJ:roLk4NBRz8UC:
-    citations: 80
+    citations: 81
     title: The association between anterior nares and nasopharyngeal microbiota in infants hospitalized for bronchiolitis
     year: '2018'
   fCbxT2wAAAAJ:u-x6o8ySG0sC:
